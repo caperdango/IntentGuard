@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "com.intentguard.app-merged_res-31:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.intentguard.app-main-33:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/layout_activity_done.xml.flat",
+        "source": "com.intentguard.app-main-33:/layout/activity_done.xml"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.intentguard.app-main-33:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.intentguard.app-main-33:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.intentguard.app-main-33:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/layout_activity_countdown.xml.flat",
+        "source": "com.intentguard.app-main-33:/layout/activity_countdown.xml"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/drawable_progress_bar_drawable.xml.flat",
+        "source": "com.intentguard.app-main-33:/drawable/progress_bar_drawable.xml"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/color_chip_bg.xml.flat",
+        "source": "com.intentguard.app-main-33:/color/chip_bg.xml"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/color_chip_stroke.xml.flat",
+        "source": "com.intentguard.app-main-33:/color/chip_stroke.xml"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.intentguard.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/layout_activity_intent.xml.flat",
+        "source": "com.intentguard.app-main-33:/layout/activity_intent.xml"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/color_chip_text.xml.flat",
+        "source": "com.intentguard.app-main-33:/color/chip_text.xml"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.intentguard.app-main-33:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.intentguard.app-main-33:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.intentguard.app-main-33:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/drawable_card_bg_accent.xml.flat",
+        "source": "com.intentguard.app-main-33:/drawable/card_bg_accent.xml"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.intentguard.app-main-33:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.intentguard.app-merged_res-31:/drawable_card_bg.xml.flat",
+        "source": "com.intentguard.app-main-33:/drawable/card_bg.xml"
+    }
+]

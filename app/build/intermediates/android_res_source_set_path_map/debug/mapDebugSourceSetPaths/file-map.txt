@@ -1,0 +1,8 @@
+com.intentguard.app-pngs-0 D:\Android app dev\IntentGuard\app\build\generated\res\pngs\debug
+com.intentguard.app-updated_navigation_xml-1 D:\Android app dev\IntentGuard\app\build\generated\updated_navigation_xml\debug
+com.intentguard.app-packageDebugResources-2 D:\Android app dev\IntentGuard\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.intentguard.app-packageDebugResources-3 D:\Android app dev\IntentGuard\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.intentguard.app-debug-4 D:\Android app dev\IntentGuard\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.intentguard.app-debug-5 D:\Android app dev\IntentGuard\app\src\debug\res
+com.intentguard.app-main-6 D:\Android app dev\IntentGuard\app\src\main\res
+gradleHome-0 C:\Users\kumaw\.gradle

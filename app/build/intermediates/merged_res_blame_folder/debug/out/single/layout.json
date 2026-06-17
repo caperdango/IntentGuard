@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.intentguard.app-mergeDebugResources-30:/layout/activity_main.xml",
+        "source": "com.intentguard.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.intentguard.app-mergeDebugResources-30:/layout/activity_countdown.xml",
+        "source": "com.intentguard.app-main-33:/layout/activity_countdown.xml"
+    },
+    {
+        "merged": "com.intentguard.app-mergeDebugResources-30:/layout/activity_done.xml",
+        "source": "com.intentguard.app-main-33:/layout/activity_done.xml"
+    },
+    {
+        "merged": "com.intentguard.app-mergeDebugResources-30:/layout/activity_intent.xml",
+        "source": "com.intentguard.app-main-33:/layout/activity_intent.xml"
+    }
+]

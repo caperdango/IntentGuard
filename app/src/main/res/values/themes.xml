@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.IntentGuard" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="android:colorBackground">@color/bg_dark</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+    </style>
+
+    <!-- Full-screen overlay theme -->
+    <style name="Theme.IntentGuard.Overlay" parent="Theme.IntentGuard">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/overlay_bg</item>
+        <item name="android:statusBarColor">@color/overlay_bg</item>
+        <item name="android:navigationBarColor">@color/overlay_bg</item>
+    </style>
+
+</resources>
